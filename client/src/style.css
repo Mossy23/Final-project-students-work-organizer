@@ -99,3 +99,39 @@ select:focus-visible {
 .delete-action:hover {
   color: #914c40;
 }
+@media (max-width: 700px) {
+  .page-shell {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    border-radius: 0 0 20px 20px;
+  }
+
+  .assignment-title-row {
+    gap: 6px;
+  }
+
+  .assignment-meta {
+    gap: 7px;
+  }
+}
+
+@media (max-width: 400px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-card {
+    padding: 16px;
+  }
+
+  .filters {
+    grid-template-columns: 1fr;
+  }
+}
