@@ -57,3 +57,16 @@ form input::placeholder,
 form textarea::placeholder,
 .filters input::placeholder {
   color: #aab3ac;
+.primary-button {
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.primary-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px #315f5025;
+}
+
+.cancel-button:hover {
+  color: #315f50;
+  background: #f5f8f4;
+}
