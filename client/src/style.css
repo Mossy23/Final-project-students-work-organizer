@@ -84,3 +84,18 @@ form textarea::placeholder,
 .status-tag.overdue {
   border: 1px solid #f4ddd3;
 }
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 3px solid #83a28e;
+  outline-offset: 3px;
+}
+
+.text-action:hover {
+  text-decoration: underline;
+}
+
+.delete-action:hover {
+  color: #914c40;
+}
