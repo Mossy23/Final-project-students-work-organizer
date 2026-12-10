@@ -46,3 +46,14 @@ body {
   transform: translateY(-3px);
   box-shadow: 0 8px 22px #294a3a12;
 }
+form input:not([type="checkbox"]),
+form textarea,
+.filters input,
+.filters select {
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+form input::placeholder,
+form textarea::placeholder,
+.filters input::placeholder {
+  color: #aab3ac;
