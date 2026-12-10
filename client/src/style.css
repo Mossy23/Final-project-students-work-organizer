@@ -70,3 +70,17 @@ form textarea::placeholder,
   color: #315f50;
   background: #f5f8f4;
 }
+.class-tag,
+.status-tag {
+  display: inline-flex;
+  align-items: center;
+  letter-spacing: 0.2px;
+}
+
+.status-tag.done {
+  border: 1px solid #dcebdd;
+}
+
+.status-tag.overdue {
+  border: 1px solid #f4ddd3;
+}
