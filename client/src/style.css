@@ -38,3 +38,11 @@ body {
 .hero-art:hover {
   transform: translateY(-5px);
 }
+.stat-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 22px #294a3a12;
+}
