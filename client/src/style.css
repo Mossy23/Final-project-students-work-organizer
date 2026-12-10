@@ -27,3 +27,14 @@ body {
 .brand:hover .brand-mark {
   transform: rotate(-6deg);
 }
+.hero {
+  background: linear-gradient(120deg, #e9efe8, #dce9dd);
+}
+
+.hero-art {
+  transition: transform 0.3s ease;
+}
+
+.hero-art:hover {
+  transform: translateY(-5px);
+}
